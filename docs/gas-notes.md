@@ -27,3 +27,6 @@ SequentialNFT keeps the smallest state set that still supports ownership, approv
 - solc --bin --abi contracts/SequentialNFT.sol
 - python3 scripts/compile_abi.py
 - Check build/SequentialNFT.abi after changes to public functions or events.
+
+## Review trigger
+- Recheck these notes if the batch limit or per-address cap changes.
